@@ -8,4 +8,4 @@ Click "change" to apply changes. If you have any trouble finding the COM port yo
 Switch to the "Display" tab and choose the bottom "Ascii" option.  It'll hide "LF" and "CR" symbols, while the first "Ascii" option won't.
 ![RealTermConfig2](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/RealTermConfig2.jpg)
 
-Now RealTerm is ready to use and you're able to try the complete application. Check the [examples]link) and the [library documentation]link) for help.
+Now RealTerm is ready to use and you're able to try the complete application.

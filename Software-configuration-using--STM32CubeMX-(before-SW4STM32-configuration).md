@@ -33,4 +33,4 @@ The CRC calculation unit must turned on. Go to "computing" -> "CRC" and select t
 Finally, go to "Project Manager" subwindow, choose your project name and "SW4STM32" as IDE. Click "GENERATE CODE".
 ![CubeGENERATECODE](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/CubeGenerateCode.jpg)
 
-We're done with Cube now. Next step is to [configure the code in SW4STM32](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/wiki/Software-configuration-using--SW4STM32-(after-STM32CubeMX-configuration)).
+We're done with Cube now. Next step is to [configure the code in SW4STM32](https://github.com/GabPGomes/AN_RFMod_CRC/wiki/Software-configuration-using--SW4STM32-(after-STM32CubeMX-configuration)).

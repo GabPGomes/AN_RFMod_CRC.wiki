@@ -27,7 +27,7 @@ Go to "System Core" -> "GPIO" in the same "Categories" side bar.  Tx_RF pin is a
 Check the USART2 configurations so we can use it in RealTerm, there is no need to change them.
 ![USARTConfig](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/USART_Config.jpg)
 
-The CRC calculation unit must turned on. Go to "computing" -> "CRC" and select the "activated" checkbox.
+The CRC calculation unit be must turned on. Go to "computing" -> "CRC" and select the "activated" checkbox.
 ![CRC_ativa](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/ativando_crc.jpg)
 
 Finally, go to "Project Manager" subwindow, choose your project name and "SW4STM32" as IDE. Click "GENERATE CODE".

@@ -12,4 +12,4 @@ Finally, we call the functions to initiate the Timer1 and the RF code. Remember 
 
 ![SW4STM32Inits](https://github.com/GabPGomes/433MHz_RF_Module_STM32F4x/blob/main/images/SW4STM32Inits.jpg)
 
-The program is almost ready to use. Now let's [configure the Realterm]link) so we can interact with the messages. 
+The program is almost ready to use. Now let's [configure the Realterm](https://github.com/GabPGomes/AN_RFMod_CRC/wiki/RealTerm-configuration) so we can interact with the messages. 
